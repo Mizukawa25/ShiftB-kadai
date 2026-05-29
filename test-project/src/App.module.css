@@ -27,26 +27,26 @@ h1 {
   margin-bottom: 16px;
 }
 
-.post-list{
+.postList{
   max-width: 960px;
   margin: 0px auto;
   padding: 24px 16px;
 }
 
-.post-card {
+.postCard {
   border-bottom: 1px solid rgb(229, 231, 235);
   display: flex;
   padding: 16px 0px;
   gap: 16px;
 }
 
-.post-content{
+.postContent{
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.post-card img {
+.postCard img {
   width: 200px;
   height: 120px;
   object-fit: cover;
@@ -59,7 +59,7 @@ article h2{
   font-weight: 700;
 }
 
-.post-body{
+.postBody{
   line-height: 1.6;
   display: -webkit-box;
   -webkit-line-clamp: 2;
@@ -68,25 +68,25 @@ article h2{
   color: rgb(55, 65, 81);
 }
 
-.post-info{
+.postInfo{
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
 }
 
-.post-date{
+.postDate{
   color: rgb(75, 85, 99);
   font-size: 0.95rem;
 }
 
-.post-categories{
+.postCategories{
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
 }
 
-.post-categories span{
+.postCategories span{
   color: rgb(55, 65, 81);
   background-color: rgb(229, 231, 235);
   border-radius:999px;
