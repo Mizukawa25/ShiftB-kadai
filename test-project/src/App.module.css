@@ -1,0 +1,97 @@
+.header{
+  display: flex;
+  justify-content: space-between;
+  background-color: #333333;
+  align-items: center;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 600;
+  color: white;
+  padding: 	16px 24px;
+  border-bottom: 1px solid rgb(229, 231, 235);
+}
+
+.header p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  display: block;
+}
+
+h1 {
+  color: rgb(17, 24, 39);
+  font-size: 22.4px;
+  margin-bottom: 16px;
+}
+
+.postList{
+  max-width: 960px;
+  margin: 0px auto;
+  padding: 24px 16px;
+}
+
+.postCard {
+  border-bottom: 1px solid rgb(229, 231, 235);
+  display: flex;
+  padding: 16px 0px;
+  gap: 16px;
+}
+
+.postContent{
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.postCard img {
+  width: 200px;
+  height: 120px;
+  object-fit: cover;
+}
+
+article h2{
+  font-size: 1.15rem;
+  color: rgb(0, 0, 0);
+  margin: 0;
+  font-weight: 700;
+}
+
+.postBody{
+  line-height: 1.6;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: rgb(55, 65, 81);
+}
+
+.postInfo{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.postDate{
+  color: rgb(75, 85, 99);
+  font-size: 0.95rem;
+}
+
+.postCategories{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.postCategories span{
+  color: rgb(55, 65, 81);
+  background-color: rgb(229, 231, 235);
+  border-radius:999px;
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  display: inline-block;
+  line-height: 1.5;
+}
