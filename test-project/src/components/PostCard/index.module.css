@@ -1,0 +1,46 @@
+.postCard {
+    border-bottom: 1px solid rgb(229, 231, 235);
+    display: flex;
+    padding: 16px 0px;
+    gap: 16px;
+  }
+  
+.postContent{
+display: flex;
+flex-direction: column;
+gap: 8px;
+}
+
+.postCard img {
+width: 200px;
+height: 120px;
+object-fit: cover;
+}
+
+article h2{
+font-size: 1.15rem;
+color: rgb(0, 0, 0);
+margin: 0;
+font-weight: 700;
+}
+
+.postBody{
+line-height: 1.6;
+display: -webkit-box;
+-webkit-line-clamp: 2;
+-webkit-box-orient: vertical;
+overflow: hidden;
+color: rgb(55, 65, 81);
+}
+
+.postInfo{
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+gap: 8px;
+}
+
+.postDate{
+color: rgb(75, 85, 99);
+font-size: 0.95rem;
+}
