@@ -6,7 +6,9 @@ import CategoryLabelList from '../../components/CategoryLabelList'
 function PostDetail() {
   const { id } = useParams()
   const post = posts.find((p) => p.id === Number(id))
-  
+  if (!post) {
+    return <p>記事が見つかりませんでした</p>
+  }
 
   return (
     <div className={styles.wrapper}>
