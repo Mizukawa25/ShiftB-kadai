@@ -1,15 +1,22 @@
-import styles from './index.module.css'
+import styles from './index.module.css' 
 import { useParams, Link } from 'react-router-dom'
-import { posts } from '../../data/posts'
 import CategoryLabelList from '../../components/CategoryLabelList'
+import { useState, useEffect } from 'react'
 
 function PostDetail() {
   const { id } = useParams()
-  const post = posts.find((p) => p.id === Number(id))
+  const [post, setPost] = useState(null)
+  useEffect(() => {
+    const fetcher = async () => {
+      const res = await fetch(`https://1hmfpsvto6.execute-api.ap-northeast-1.amazonaws.com/dev/posts/${id}`) 
+      const data = await res.json()
+      setPost(data.post)
+    }
+    fetcher()
+  }, [])
   if (!post) {
     return <p>記事が見つかりませんでした</p>
   }
-
   return (
     <div className={styles.wrapper}>
         <img src={post.thumbnailUrl} className={styles.thumbnail}/>
