@@ -15,6 +15,7 @@ const Contact = () => {
     setEmailError("")
     setMessageError("")
     let isValid = true
+    const emailPattern = /^\S+@\S+\.\S+$/
     if (name === "") {
       setNameError("お名前は必須です。")
       isValid = false
@@ -24,6 +25,9 @@ const Contact = () => {
     }
     if (email === "") {
       setEmailError("メールアドレスは必須です。")
+      isValid = false
+    } else if (!emailPattern.test(email)) {
+      setEmailError("メールアドレスの形式が正しくありません。")
       isValid = false
     }
     if (message === "") {
@@ -49,7 +53,7 @@ const Contact = () => {
   return (
     <div className={styles.container} >
       <h1 className={styles.heading}>問合わせフォーム</h1>
-      <form onSubmit={handleSubmit}>
+      <form onSubmit={handleSubmit} noValidate>
         <div className={styles.row}>
           <label htmlFor="name">お名前</label>
           <div className={styles.field}>

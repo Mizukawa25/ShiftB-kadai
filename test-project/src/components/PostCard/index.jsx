@@ -5,6 +5,7 @@ function PostCard({ post }){
   return (
     <article className={styles.postCard}>
       <img src={post.thumbnailUrl}/>
+      
       <div className={styles.postContent}>
         <div className={styles.postInfo}>
           <p className={styles.postDate}>{new Date(post.createdAt).getFullYear()}年{new Date(post.createdAt).getMonth() + 1}月{new Date(post.createdAt).getDate()}日</p>
